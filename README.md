@@ -20,8 +20,8 @@ React · Redux Toolkit · Module Federation · Vite · Webpack · Next.js · Sto
 
 #### Projects
 
-- [react-mfe-starter](https://github.com/sarathic07/react-mfe-starter): Module Federation on Vite: host, two remotes, per-tenant loading, shared Redux store and UI library
-- [react-ai-chat-ui](https://github.com/sarathic07/react-ai-chat-ui): streaming AI chat UI in React with a Node server for Claude; runs in mock mode without an API key
+- [react-mfe-starter](https://github.com/sarathic07/react-mfe-starter): Module Federation on Vite: host, two remotes, per-tenant loading, shared Redux store and UI library ([live demo](https://react-mfe-starter.vercel.app))
+- [react-ai-chat-ui](https://github.com/sarathic07/react-ai-chat-ui): streaming AI chat UI in React with a Node server for Claude; runs in mock mode without an API key ([live demo](https://react-ai-chat-ui.vercel.app))
 - [trading-checklist](https://github.com/sarathic07/trading-checklist): React app ([live demo](https://trading-checklist-woad.vercel.app))
 
 #### Work with me
